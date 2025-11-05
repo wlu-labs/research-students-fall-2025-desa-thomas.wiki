@@ -7,7 +7,7 @@
 | **Results & Contributions**<br>(metrics)     | - FL offers advantages in: data privacy, reducing network usage, and collaborative intelligence.<br><br>- With advancements of adjacent tech: 5G, V2X, FL is expected to bring improvements to the CAV domain. |
 | **Limitations and Open Questions **          | - More research and real-world simulators/pre-trained base models needed.<br>- Lack of standard datasets and benchmarks for FL4CAV                                                                             |
 | **Relevance to Topic**                       | - Overview of relevant FCL application (to CAVs) and associated research<br>- Important baseline for integrating xTP-LLM explainability with FCL                                                               |
-## Hamedi, et al. (2025) Federated continual learning: Concepts, challenges and solutions
+## Hamedi, et al. (2025) Federated Continual Learning: Concepts, Challenges and Solutions
 
 | **Title and citation**              | `Hamedi, et al. (2025) Federated continual learning: Concepts, challenges and solutions`                                                                                                                                                                                               |
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
